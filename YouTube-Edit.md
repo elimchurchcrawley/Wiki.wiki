@@ -11,8 +11,7 @@ EG:
 Full Service - 28th Feb 2021 - By His Stripes Part 2 - Biblical Health
 ```
 
-3) Remove Zoom Section from Description
-
+3) Remove Zoom Section from Description and reword if required
 4) Update Thumbnail if you have it (notify via slack if you don't)
 
 5) Add Meta data:
@@ -28,6 +27,18 @@ Video Location: Elim Church Crawley
 Add Tags:
 
 Recommended from https://rapidtags.io/generator
+
+6) Add Timecodes for breakpoints that are relevant to the service don't be limited to just these
+EG
+```
+0:00​​​​​​​ Countdown
+8:45​​​​​ Intro
+12:18​​​​​​​ Worship
+35:13​​​​​ Community Engagement
+36:46​​​​​​​ Sermon &​ Communion 
+1:08:15​​​​​​​ Worship 
+1:16:13​​​​ Announcements & Close
+```
 
 ## How to Create Sermon Youtube Video
 
