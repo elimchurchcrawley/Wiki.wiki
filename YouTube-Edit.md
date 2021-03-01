@@ -28,7 +28,7 @@ Recommended from https://rapidtags.io/generator
 
 6) Add Timecodes for breakpoints that are relevant to the service don't be limited to just these
 
-EG
+EG:
 ```
 0:00​​​​​​​ Countdown
 8:45​​​​​ Intro
