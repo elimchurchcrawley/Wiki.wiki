@@ -40,55 +40,68 @@ EG:
 ```
 
 ## How to Create Sermon Youtube Video
+1) Edit Video & Open Youtube's Editor tab
+
+2) enter first Timecode
+
+3) Click Trim and Drag Blue bar to appropriate place, once happy with Start
+
+4) enter end Timecode & click on split
+
+5) Drag new blue bar(s) to appropriate place
+
+6) Once Happy click preview
+
+7) Click Save as New & select Private
+
+8) Wait for New Video to be rendered
 
 ## Procedure for editing the Sermon Youtube
 
--> Rename Video to 
+1) Rename Video to 
 ```
 Title - Preacher
 ```
 
 EG
 
-
 ```
 By His Stripes Part 2 - Biblical Health - Mike Keeping
 ```
 
--> Add Video to All Sermons Playlist
+2) Add Video to All Sermons Playlist
 
--> Add Sermon to Series Playlist if it Exists (notify via slack if one doesn't)
+3) Add Sermon to Series Playlist if it Exists (notify via slack if one doesn't)
 
--> Update Thumbnail if you have it (notify via slack if you don't)
+4) Update Thumbnail if you have it (notify via slack if you don't)
 
--> Add Meta data Set:
+5) Add Meta data Set:
 
+```
 Video Language
-
 Title and Description Language
-
 Recording Date
-
 Video Location: Elim Church Crawley
 
 Add Tags:
-
 Recommended from https://rapidtags.io/generator
+```
 
-
--> Edit Description to just Sermon Content
-
+6) Edit Description to just Sermon Content
 
 
 ## Exporting Youtube to MP3
-- go to private Video
-untick notify subscribers (important)
-make video Public
-go to youtube to mp3 converter eg: 
+
+1)go to private Video
+
+2)untick notify subscribers (important)
+
+3) make video Public
+
+4) go to youtube to mp3 converter eg: 
 https://youtubetomp3music.com/en6/
 
-Make Video Private again - Unless we are good to launch
-
+5) Make Video Private again - until it has thumbnail and we are ready to launch
 
 ## Uploading a podcast
 -> Already Written and in Onenote
