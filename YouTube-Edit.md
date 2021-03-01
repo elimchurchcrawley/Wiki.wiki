@@ -16,17 +16,15 @@ Full Service - 28th Feb 2021 - By His Stripes Part 2 - Biblical Health
 
 5) Add Meta data:
 
+```
 Video Language
-
 Title and Description Language
-
 Recording Date
-
 Video Location: Elim Church Crawley
 
 Add Tags:
-
 Recommended from https://rapidtags.io/generator
+```
 
 6) Add Timecodes for breakpoints that are relevant to the service don't be limited to just these
 EG
