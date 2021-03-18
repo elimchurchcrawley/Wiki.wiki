@@ -69,9 +69,9 @@ EG
 By His Stripes Part 2 - Biblical Health - Mike Keeping
 ```
 
-2) Add Video to All Sermons Playlist
+2) **ONLY DO WHEN PUBLIC** Add Video to All Sermons Playlist
 
-3) Add Sermon to Series Playlist if it Exists (notify via slack if one doesn't)
+3) **ONLY DO WHEN PUBLIC** Add Sermon to Series Playlist if it Exists (notify via slack if one doesn't)
 
 4) Update Thumbnail if you have it (notify via slack if you don't)
 
