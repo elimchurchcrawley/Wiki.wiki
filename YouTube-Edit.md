@@ -40,21 +40,33 @@ EG:
 ```
 
 ## How to Create Sermon Youtube Video
-1) Edit Video & Open Youtube's Editor tab
+1) Go to Your Channel
 
-2) enter first Timecode
+2) Click Manage Video's
 
-3) Click Trim and Drag Blue bar to appropriate place, once happy with Start
+3) Ensure you are on the Content Tab and click Live at the top to show all the live streams
 
-4) enter end Timecode & click on split
+4) Hover over the video you want and click the three dot option and click download
 
-5) Drag new blue bar(s) to appropriate place
+** WAIT FOR VIDEO TO DOWNLOAD **
 
-6) Once Happy click preview
+5) Click Create at the top right and click upload videos
 
-7) Click Save as New & select Private
+6) Click Select Files and select the file you have just downloaded.
 
-8) Wait for New Video to be rendered
+7) Once the File has uploaded - Edit Video & Open Youtube's Editor tab
+
+8) enter first Timecode
+
+9) Click Trim and Drag Blue bar from each side to appropriate place, once happy with Start
+
+NB: enter end Timecode to skip to where you want to make it easier.
+
+10) Once Happy click preview
+
+11) Click Save
+
+12) Wait for New Video to be rendered
 
 ## Procedure for editing the Sermon Youtube
 
