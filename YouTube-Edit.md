@@ -4,11 +4,12 @@
 
 2) Rename Service:
 ```
-Full Service - Date - Title
+Full Service - Preacher - Title - Date
 ```
 EG:
 ```
-Full Service - 28th Feb 2021 - By His Stripes Part 2 - Biblical Health
+FULL Service - Jamie Lavery - Forgiveness - 20/02/22
+
 ```
 
 3) Remove Zoom Section from Description and reword if required
