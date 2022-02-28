@@ -73,13 +73,13 @@ NB: enter end Timecode to skip to where you want to make it easier.
 
 1) Rename Video to 
 ```
-Title - Preacher
+Preacher - Title - Date
 ```
 
 EG
 
 ```
-By His Stripes Part 2 - Biblical Health - Mike Keeping
+Jamie Lavery - God's Kingdom Brings Joy & Rest - 27/02/22
 ```
 
 2) **ONLY DO WHEN PUBLIC** Add Video to All Sermons Playlist
@@ -87,6 +87,8 @@ By His Stripes Part 2 - Biblical Health - Mike Keeping
 3) **ONLY DO WHEN PUBLIC** Add Sermon to Series Playlist if it Exists (notify via slack if one doesn't)
 
 4) Update Thumbnail if you have it (notify via slack if you don't)
+
+> Note: you can download this from other videos in the series.
 
 5) Add Meta data Set:
 
