@@ -41,33 +41,35 @@ EG:
 ```
 
 ## How to Create Sermon Youtube Video
-1) Go to Your Channel
+### 1) Go to Your Channel
+https://www.youtube.com/channel/UCc3hvTT3-LDYZws7cctJzFQ
 
-2) Click Manage Video's
+### 2) Click Manage Video's
+![Manage Videos](https://user-images.githubusercontent.com/826712/155911510-d6f61df5-5d49-466d-96ee-aacf4be11be4.png)
 
-3) Ensure you are on the Content Tab and click Live at the top to show all the live streams
+### 3) Ensure you are on the Content Tab and click Live at the top to show all the live streams
+![live](https://user-images.githubusercontent.com/826712/155911523-e3002adf-ed97-4785-acea-04b6c8608a12.png)
 
-4) Hover over the video you want and click the three dot option and click download
+### 4) Click on the Thumbnail or details icon for the video you want 
+![details](https://user-images.githubusercontent.com/826712/155911532-31b969a5-636b-4602-877c-f7757be4d44b.png)
 
-** WAIT FOR VIDEO TO DOWNLOAD **
+5) ### Click on the Editor icon on the left side
+![Editor](https://user-images.githubusercontent.com/826712/155911546-b8132cdb-7354-4ed6-ac0a-f0644f63a284.png)
 
-5) Click Create at the top right and click upload videos
+### 6) Click on Trim (Blue bars should appear at either side of the video timeline)
+![trim](https://user-images.githubusercontent.com/826712/155911571-eb73b786-a034-4ca9-b405-57bcfcaa4655.png)
 
-6) Click Select Files and select the file you have just downloaded.
+### 7) Drag Blue bar from each side to appropriate place
 
-7) Once the File has uploaded - Edit Video & Open Youtube's Editor tab
+### 8) Once Happy click preview
+![preview](https://user-images.githubusercontent.com/826712/155911583-e19b389a-5953-4e20-9597-c3e8e9b95c25.png)
 
-8) enter first Timecode
 
-9) Click Trim and Drag Blue bar from each side to appropriate place, once happy with Start
+### 9) Click three dots next to Save button (DO NOT CLICK SAVE) then click Save as new
+![Save as new](https://user-images.githubusercontent.com/826712/155911596-560687ca-af81-4a1f-a5cb-218f1e0c66ef.png)
 
-NB: enter end Timecode to skip to where you want to make it easier.
+**10) Wait for New Video to be rendered**
 
-10) Once Happy click preview
-
-11) Click Save
-
-12) Wait for New Video to be rendered
 
 ## Procedure for editing the Sermon Youtube
 
