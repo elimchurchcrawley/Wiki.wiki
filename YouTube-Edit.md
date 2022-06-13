@@ -115,8 +115,10 @@ Recommended from https://rapidtags.io/generator
 
 3) make video Public
 
-4) go to youtube to mp3 converter eg: 
-https://320ytmp3.com/en55/
+4) go to youtube to mp3 converter eg: (please let me know if any of these work and if you have better suggestions) 
+https://ytmp3.cc
+https://mp3fy.com/en65/
+https://loader.to
 
 5) Make Video Private again - until it has thumbnail and we are ready to launch
 
